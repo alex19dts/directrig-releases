@@ -8,6 +8,29 @@ Only the [latest version](https://github.com/alex19dts/directrig-releases/releas
 
 ---
 
+## [3.0.1] - 2026-12-24
+
+Manual completo y una ventana de Control MIDI más fácil de entender. Actualización gratuita: tu licencia sirve igual. (English below)
+
+### Añadido
+- **Manual**: Ayuda › Manual abre en la web el manual completo, con buscador y en PDF. También lo encuentras con Ctrl+K.
+
+### Cambiado
+- **Control MIDI (Pedalera)**: el botón que decide si un mensaje llega también a los plugins dice ahora «Solo DirectRig» o «También plugins», en lugar de «Consumir» y «Pasar: SÍ». La forma de leer el pedal se llama ahora «Al pisar», «Encender / apagar» o «Pedal alterno». Pasa el ratón por esos botones y la ventana te explica qué hacen.
+- **Diagnóstico**: prompt de soporte v7.
+
+### Corregido
+- **Punto de conexión (Pro)**: la explicación del tipo Mid/Side cortaba mal una línea en español.
+
+### In English
+The full manual, and a MIDI control window that is easier to understand. Free update: your license works just the same.
+- **Manual**: Help › Manual opens the full manual on the website, with search and as a PDF. Ctrl+K finds it too.
+- **Host MIDI Control (Pedalboard)**: the button that decides whether a message also reaches the plugins now reads "DirectRig only" or "Plugins too", instead of "Consume" and "Pass: ON". The way the pedal is read is now called "On press", "On / off" or "Latching pedal". Hover over those buttons and the window explains what they do.
+- **Diagnostics**: support prompt v7.
+- **Fixed**: the note about the Mid/Side type of the connection point (Pro) broke a line badly in Spanish.
+
+---
+
 ## [3.0.0] - 2026-12-23
 
 Bancos A, B y C dentro de cada preset, sidechain, puerta de ruido como módulo, medidores nuevos y un aspecto renovado. Actualización gratuita: tu licencia sirve igual. (English below)

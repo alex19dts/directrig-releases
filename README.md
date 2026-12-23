@@ -6,6 +6,7 @@ Canal oficial de distribución para Windows 10/11 (x64). El código fuente perma
 
 - **[Descargar última Release](https://github.com/alex19dts/directrig-releases/releases/latest)**
 - **[Historial de cambios de todas las versiones · Changelog](CHANGELOG.md)**
+- **[Manual](https://directrig.com/manual)** · **[Manual in English](https://directrig.com/en/manual)**
 
 El instalador unificado (`DirectRig-Setup-<version>-win64.exe`) incluye ambas aplicaciones:
 - **DirectRig** — Host VST2/VST3 y ASIO/WASAPI de ultra baja latencia para directo, con afinador cromático, analizador espectral, curva de respuesta, auditoría de Windows/USB y Modo Bunker.
