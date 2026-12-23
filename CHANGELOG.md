@@ -1,0 +1,417 @@
+# Historial de cambios · Changelog
+
+Qué ha cambiado en cada versión de DirectRig y DirectRig Pro. Desde la 2.0.0, cada versión incluye el texto en inglés al final (*In English*).
+Solo se ofrece para descargar la [última versión](https://github.com/alex19dts/directrig-releases/releases/latest), que es gratuita para todas las licencias.
+
+What has changed in each version of DirectRig and DirectRig Pro. From 2.0.0 on, each version has its English text at the end (*In English*).
+Only the [latest version](https://github.com/alex19dts/directrig-releases/releases/latest) is available to download. It is free for every license.
+
+---
+
+## [3.0.0] - 2026-12-23
+
+Bancos A, B y C dentro de cada preset, sidechain, puerta de ruido como módulo, medidores nuevos y un aspecto renovado. Actualización gratuita: tu licencia sirve igual. (English below)
+
+### Añadido
+- **Bancos en cada preset (Pro)**: cada preset guarda sus bancos A, B y C, cada uno con sus plugins, cables, entradas, salidas y snapshots. Por ejemplo, A para una guitarra, B para otra y C sin cabina. La letra se mantiene al cambiar de preset; si el siguiente no la tiene, suena su A y te avisa. Con clic derecho en la letra creas un banco a partir de otro, lo intercambias con A, lo vacías o traes el de otro preset.
+- **Sidechain (Pro)**: los plugins con entrada auxiliar enseñan un pin SC. Suelta un cable en él y el plugin reacciona a esa señal, aunque silencies su origen.
+- **Noise Gate como módulo (Pro)**: ponlo en cualquier punto del patcher, tantos como quieras, con su curva y su propia entrada SC.
+- **Medidor grande**: doble clic en un medidor (o Ctrl+Shift+V) abre una ventana con pico, RMS, LUFS y fase, del tamaño que quieras y fijable sobre otros programas.
+- **Módulo Medidor (Pro)**: mide en cualquier punto del patcher sin tocar el sonido. Cada medidor tiene su propio modo.
+- **Presets y perfiles como archivos**: los presets son ahora `.drig` y los perfiles de audio `.drigp`, y se abren con doble clic desde Windows. En Pro, «Importar presets al setlist» y «Exportar preset».
+- **Panel de Gain / Pan (Pro)**: doble clic en el módulo. Puedes tener abiertos a la vez los paneles de varios módulos.
+- **Cambiar el nombre de un módulo (Pro)**: con clic derecho, también en los plugins.
+- **Punto de conexión suelto (Pro)**: añádelo desde el menú y conéctalo después.
+
+### Cambiado
+- **Aspecto**: tarjetas, pines y luces nuevos en el patcher, con un color para cada tipo de módulo, y los mismos colores en todas las ventanas.
+- **Barra de presets (Pro)**: presets y snapshots en dos filas, con el tempo y el compás siempre a la vista.
+- **Un solo «Guardar preset» (Pro)**: guarda los tres bancos con sus snapshots, y se pone ámbar cuando hay cambios.
+- **Modo Escenario (Pro)**: el compás junto al tempo, y paneles de entradas y salidas grandes que abres cuando los necesitas.
+- **Medidores**: todas las entradas y salidas enseñan el pico y el nivel medio (RMS).
+- **Patcher**: zoom hasta el 300 %. Con el PDC activo, latencia y tiempo de cálculo encima de cada módulo, también de los propios de DirectRig.
+- **Snapshots (Pro)**: hasta 8 por banco. Un preset que ya tenga más los conserva.
+- **Diagnóstico**: prompt de soporte v6.
+
+### Corregido
+- DirectRig Pro podía cerrarse al arrancar o al crear un setlist.
+- Si dejabas un preset con cambios, volvías a él y lo guardabas, su snapshot activo se guardaba sin esos cambios.
+
+### Ten en cuenta
+- Tus presets, perfiles y setlists se abren igual. La puerta de ruido de una entrada pasa a ser un módulo con el mismo ajuste, y antes de guardar ese preset se deja una copia en la carpeta «Copias».
+- La 2.3.0 y anteriores solo ven el banco A de un preset de la 3.0.0, sin el Noise Gate ni sus cables. Si lo guardas allí, se pierden también B y C: actualiza todos tus equipos.
+
+### In English
+Banks A, B and C inside every preset, sidechain, the noise gate as a module, new meters and a refreshed look. Free update: your license works just the same.
+- **Banks in every preset (Pro)**: each preset keeps its banks A, B and C, each with its own plugins, cables, inputs, outputs and snapshots. For example, A for one guitar, B for another and C with no cab. The letter stays when you change preset; if the next one does not have it, its A plays and DirectRig tells you. Right-click the letter to create a bank from another one, swap it with A, empty it or bring one from another preset.
+- **Sidechain (Pro)**: plugins with an auxiliary input show an SC pin. Drop a cable on it and the plugin reacts to that signal, even if you mute its source.
+- **Noise Gate as a module (Pro)**: put it anywhere in the patcher, as many as you like, with its curve and its own SC input.
+- **Big meter**: double-click a meter (or press Ctrl+Shift+V) to open a window with peak, RMS, LUFS and phase, in any size, and pin it over other programs.
+- **Meter module (Pro)**: measures anywhere in the patcher without touching the sound. Each meter has its own mode.
+- **Presets and profiles as files**: presets are now `.drig` and audio profiles `.drigp`, and they open from Windows with a double click. In Pro, "Import Presets into the Setlist" and "Export Preset".
+- **Gain / Pan panel (Pro)**: double-click the module. The panels of several modules can stay open at once.
+- **Rename a module (Pro)**: with a right click, plugins too.
+- **Loose connection point (Pro)**: add it from the menu and wire it later.
+- **Look**: new cards, pins and lights in the patcher, with a color for each kind of module, and the same colors in every window.
+- **Preset bar (Pro)**: presets and snapshots in two rows, with the tempo and the time signature always in sight.
+- **A single "Save preset" (Pro)**: it saves the three banks with their snapshots, and turns amber when there are changes.
+- **Stage Mode (Pro)**: the time signature next to the tempo, and big input and output panels you open when you need them.
+- **Meters**: every input and output shows the peak and the average level (RMS).
+- **Patcher**: zoom up to 300%. With PDC on, latency and processing time above every module, DirectRig's own too.
+- **Snapshots (Pro)**: up to 8 per bank. A preset that already has more keeps them.
+- **Diagnostics**: support prompt v6.
+- **Fixed**: DirectRig Pro could close at startup or when creating a setlist.
+- **Fixed**: leaving a preset with changes, coming back to it and saving it stored its active snapshot without them.
+- **Please note**: your presets, profiles and setlists open just the same. The noise gate of an input becomes a module with the same settings, and a copy of that preset is left in the "Copias" folder before it is saved.
+- **Please note**: 2.3.0 and earlier only see bank A of a 3.0.0 preset, without the Noise Gate and its cables. Saving it there also loses B and C: update all your computers.
+
+---
+
+## [2.3.0] - 2026-12-23
+
+El punto de conexión gana un tipo Mid/Side, un retardo en cada salida y volumen constante en A/B. (English below)
+
+### Añadido
+- **Retardo en cada salida del punto de conexión (Pro)**: Delay A y Delay B, de 0 a 50 ms, en los cinco tipos. Sirve para doblar la guitarra en estéreo o para alinear dos amplis por décimas de milisegundo. Puedes moverlo mientras suena, sin clics. El PDC no lo corrige, porque es a propósito.
+- **Mid/Side (Pro)**: quinto tipo del punto de conexión. Manda el centro por un cable y los lados por otro. «Mezcla A» y «Mezcla B» eligen cuánto lleva cada salida: solo el centro, solo los lados o cualquier punto intermedio.
+- **Mismo volumen en todo el recorrido (Pro)**: opción del tipo A/B para que, al pasar de un sonido a otro con el pedal de expresión, el volumen no suba en el centro. Viene desactivada.
+
+### Cambiado
+- **Diagnóstico**: prompt de soporte v5, con las novedades del punto de conexión.
+
+### Ten en cuenta
+- Un preset con estas novedades abierto en la 2.2.0 conserva el punto, pero Mid/Side pasa a ser Y, y se pierden el retardo y la opción de volumen.
+
+### In English
+The connection point gets a Mid/Side type, a delay on each output and an even volume in A/B.
+- **Delay on each output of the connection point (Pro)**: Delay A and Delay B, from 0 to 50 ms, in all five types. Use it to double the guitar in stereo or to line up two amps by tenths of a millisecond. You can move it while it sounds, without clicks. The PDC does not correct it, because it is on purpose.
+- **Mid/Side (Pro)**: a fifth type of connection point. It sends the center down one cable and the sides down another. "Mix A" and "Mix B" choose how much each output carries: only the center, only the sides or anything in between.
+- **Same volume all the way (Pro)**: an option of the A/B type so that, when you go from one sound to another with the expression pedal, the volume does not rise in the middle. Off by default.
+- **Diagnostics**: support prompt v5, with what is new in the connection point.
+- **Please note**: a preset that uses these opened in 2.2.0 keeps the point, but Mid/Side becomes Y, and the delay and the volume option are lost.
+
+---
+
+## [2.2.0] - 2026-12-23
+
+Puerta de ruido en cada entrada y puntos de conexión para repartir un cable en dos caminos. (English below)
+
+### Añadido
+- **Puerta de ruido (Pro)**: botón GATE en cada entrada de audio del bloque «From DirectRig», con Threshold, Hysteresis, Ratio, Range, Attack, Hold y Release. «Medir ruido» pone el threshold justo por encima del ruido de tu guitarra en dos segundos. Tres puntos de partida (Suave, Normal y Seca), copiar y pegar entre presets y un filtro para que el zumbido de red no abra la puerta. Se guarda con el preset y con cada snapshot.
+- **Ajuste general de la puerta (Pro)**: sube o baja hasta 20 dB el threshold de todos los presets a la vez, para otra sala u otra guitarra.
+- **Punto de conexión en los cables (Pro)**: clic derecho en un cable para partirlo en dos salidas, A y B. Añadirlo no cambia el sonido y quitarlo vuelve a unir el cable. También junta varios cables en uno. Los ajustes se guardan con el preset y con cada snapshot. Cuatro tipos:
+  - Y: a las dos salidas, con balance en cada una y «Centrar» para los plugins mono.
+  - A/B: elige a cuál va, o cuánto a cada una, con un pulsador o un pedal de expresión de la pedalera.
+  - Crossover: graves a una salida y agudos a la otra, de 25 Hz a 15 kHz.
+  - Dynamic: lo que tocas flojo va a una salida y lo fuerte a la otra.
+
+### Cambiado
+- **Afinador**: con el Modo Bunker activo sigue siempre a su velocidad normal. La opción que frena los medidores y el espectro ahora se llama «Dibujar menos con el Bunker activo» y dice exactamente qué cambia.
+- **Diagnóstico**: prompt de soporte v4, con la puerta de ruido y los puntos de conexión.
+
+### Corregido
+- **Sin guardar (Pro)**: cambiar el volumen o el mute de una entrada o una salida en su panel marca el preset como «sin guardar».
+
+### Ten en cuenta
+- Un preset con puntos de conexión abierto en la 2.1.0 o anterior pierde el punto y sus cables.
+
+### In English
+A noise gate on each input and connection points that send a cable down two paths.
+- **Noise gate (Pro)**: a GATE button on each audio input of the "From DirectRig" block, with Threshold, Hysteresis, Ratio, Range, Attack, Hold and Release. "Measure noise" sets the threshold just above your guitar's noise in two seconds. Three starting points (Soft, Normal and Tight), copy and paste between presets, and a filter so mains hum does not open the gate. Saved with the preset and with each snapshot.
+- **General gate adjustment (Pro)**: raises or lowers the threshold of every preset at once by up to 20 dB, for another room or another guitar.
+- **Connection point on cables (Pro)**: right-click a cable to split it into two outputs, A and B. Adding it does not change the sound, and removing it joins the cable again. It also merges several cables into one. Its settings are saved with the preset and with each snapshot. Four types:
+  - Y: to both outputs, with a balance on each and "Center" for mono plugins.
+  - A/B: choose where it goes, or how much to each, with a footswitch or an expression pedal on your controller.
+  - Crossover: lows to one output and highs to the other, from 25 Hz to 15 kHz.
+  - Dynamic: what you play softly goes to one output and what you play hard to the other.
+- **Tuner**: it now always runs at its normal speed while Bunker Mode is active. The option that slows down the meters and the spectrum is now called "Draw less while Bunker is active" and says exactly what it changes.
+- **Diagnostics**: support prompt v4, with the noise gate and the connection points.
+- **Fixed, unsaved changes (Pro)**: changing the volume or mute of an input or output in its panel marks the preset as unsaved.
+- **Please note**: a preset with connection points opened in 2.1.0 or earlier loses the point and its cables.
+
+---
+
+## [2.1.0] - 2026-12-22
+
+Looper, presets que se cargan de una vez (también el setlist entero), cambios sin guardar que no se pierden, compás de cada canción y sonidos del clic. (English below)
+
+### Añadido
+- **Looper (Pro)**: «Añadir Looper» en el patcher. Un botón para grabar, reproducir y sobregrabar, más Borrar y Pausa; bucle libre o ajustado a compases del tempo, y «Cuenta antes de grabar» de un compás. Hay un bucle para todo el programa: colócalo antes del simulador de ampli y el bucle suena con el sonido de cada preset; los presets sin el módulo lo llevan a tiempo en silencio. Se puede guardar y abrir en archivo WAV, se conserva al cerrar (vuelve en pausa) y al cambiar la frecuencia o la memoria (128, 256 o 512 MB). Con la pedalera: grabar / reproducir / sobregrabar, borrar y pausa.
+- **El setlist entero en memoria (Pro)**: en Directo → Presets en memoria, «Todo el setlist» carga todos sus presets al abrirlo y luego cambias de página sin esperas. Si no cabe todo, carga las páginas más cercanas y el resto al abrirlas. «Parar aquí» (o Esc) para la carga.
+- **Límite de RAM (Pro)**: en el mismo menú, automático, un tamaño en GB o el máximo, con lo que está en uso. Siempre deja margen a Windows.
+- **Sin guardar (Pro)**: si dejas un preset con cambios sin guardar, se guarda una copia y aparece «Sin guardar: N» en el setlist. Desde ahí lo guardas encima, como preset nuevo, lo escuchas o lo descartas. Pulsar un preset vacío abre uno nuevo sin corte de sonido.
+- **Compás de cada canción (Pro)**: dos números junto al tempo (clic para elegir, rueda para pasar). Los compases que se usan en música, con sus agrupaciones (5/8 en 2+3, 7/8 en 2+2+3, 9/8 en 2+2+2+3…). Se guarda con el tempo del preset y se envía a los plugins.
+- **Sonidos del clic (Pro)**: metrónomo, baquetas o charles suave, con tres acentos: fuerte en el primer tiempo, medio al empezar cada grupo y suave el resto.
+
+### Cambiado
+- **Carga de presets (Pro)**: al abrir una página se cargan todos sus presets de una vez, bajo un círculo de progreso. El sonido no se corta, la pedalera funciona y un preset que pises se carga primero. Después, cada cambio es instantáneo y nada se carga por detrás mientras tocas.
+- **Plugins que se reutilizan (Pro)**: los plugins ya usados se quedan cargados hasta el límite de RAM, y una página nueva los aprovecha. Medido a 192 kHz / 128 muestras con 14 presets y 72 plugins: 33 s y 8,8 GB de RAM el setlist entero; entre dos páginas ya abiertas, de 0,2 a 0,4 s.
+- **Vuelta al preset anterior (Pro)**: instantánea, también mientras suena su cola. Un preset que dejas con cambios vuelve con ellos.
+- **Presets en memoria**: el menú queda en «Todo el setlist», «Toda la página activa» (por defecto) y «Ninguno». Las opciones con los presets vecinos pasan a «Toda la página activa».
+- **Celdas del setlist**: un círculo que se llena mientras el preset se carga, en vez de «2/6».
+- **Bancos B y C**: reutilizan los plugins ya cargados; ya no se mantiene una copia aparte de los del banco A, lo que ahorra RAM.
+- **Al cerrar**, la ventana desaparece en cuanto todo está guardado.
+- **Textos**: «preset» en lugar de «hueco».
+- **Diagnóstico**: el registro dice qué parte de la carga de cada plugin tarda y por qué se paró una carga (la RAM o la memoria reservable de Windows). Prompt de soporte v3.
+
+### Corregido
+- **Snapshots**: duplicar, borrar o cambiar la transición se guarda en el preset, como crear o renombrar. Al borrar el snapshot que suena pasa a sonar el que ocupa su sitio, y al borrar otro sigue sonando el mismo.
+- **Gain / Pan** añadido con el botón o con Mayús+U: los snapshots lo incluyen y el preset cuenta como editado.
+
+### In English
+Looper, presets that load at once (the whole setlist too), unsaved changes that are not lost, a time signature per song and click sounds.
+- **Looper (Pro)**: "Add Looper" in the patcher. One button to record, play and overdub, plus Clear and Pause; a free loop or rounded to bars of the tempo, and a one-bar "Count-in before recording". There is one loop for the whole program: place it before the amp sim and the loop plays through each preset's sound; presets without the module keep it in time, silently. It can be saved to and opened from a WAV file, it is kept on closing (it comes back paused) and on changing the sample rate or the memory (128, 256 or 512 MB). From the foot controller: record / play / overdub, clear and pause.
+- **The whole setlist in memory (Pro)**: in Live → Presets kept in memory, "The whole setlist" loads all its presets when it is opened, and then you change pages without waiting. If it does not all fit, it loads the nearest pages and the rest when you open them. "Stop here" (or Esc) stops the load.
+- **RAM limit (Pro)**: in the same menu, automatic, a size in GB or the most, with what is in use. It always leaves room for Windows.
+- **Unsaved (Pro)**: if you leave a preset with unsaved changes, a copy is kept and "Unsaved: N" shows in the setlist. From there you save it over, save it as a new preset, listen to it or discard it. Clicking an empty preset opens a new one with no break in the sound.
+- **Time signature per song (Pro)**: two numbers next to the tempo (click to choose, wheel to step). The meters used in music, with their groupings (5/8 as 2+3, 7/8 as 2+2+3, 9/8 as 2+2+2+3…). It is saved with the preset's tempo and sent to plugins.
+- **Click sounds (Pro)**: metronome, sticks or soft hi-hat, with three accents: strong on the first beat, medium at the start of each group and soft on the rest.
+- **Preset loading (Pro)**: opening a page loads all its presets at once, under a progress ring. The sound never stops, the foot controller works and a preset you select loads first. After that, every switch is instant and nothing loads behind you while you play.
+- **Reused plugins (Pro)**: plugins already used stay loaded up to the RAM limit, and a new page reuses them. Measured at 192 kHz / 128 samples with 14 presets and 72 plugins: 33 s and 8.8 GB of RAM for the whole setlist; between two pages already opened, 0.2 to 0.4 s.
+- **Back to the previous preset (Pro)**: instant, also while its tail rings. A preset you leave with changes comes back with them.
+- **Presets kept in memory**: the menu is now "The whole setlist", "The whole active page" (default) and "None". The neighbour preset options become "The whole active page".
+- **Setlist tiles**: a ring that fills up while the preset loads, instead of "2/6".
+- **Banks B and C**: they reuse plugins already loaded; a separate copy of bank A's plugins is no longer kept, which saves RAM.
+- **On closing**, the window goes as soon as everything is saved.
+- **Diagnostics**: the log shows which part of each plugin's load takes the time and why a load stopped (RAM, or the memory Windows can reserve). Support prompt v3.
+- **Fixed, snapshots**: duplicating, deleting or changing the transition is saved in the preset, like adding or renaming. Deleting the snapshot that is playing switches to the one in its place; deleting another keeps the same one playing.
+- **Fixed, Gain / Pan** added with the button or Shift+U: the snapshots include it and the preset counts as edited.
+
+---
+
+## [2.0.5] - 2026-12-21
+
+Pedal de expresión, clic con cuenta de entrada y tempo grande en el Modo Escenario. (English below)
+
+### Añadido
+- **Pedal de expresión en los módulos (Pro)**: clic derecho en un Utility → «Pedal de expresión: volumen...», o en un plugin → «Pedal de expresión: asignar...», mueves en el plugin el control que quieras (wah, pitch, volumen...) y luego el pedal. Sigue el pedal en todo su recorrido, se guarda en el patch, los snapshots no le quitan el control, mover el pedal no cuenta como edición y al cambiar de preset el pedal sigue donde tengas el pie. Si no llega nada por MIDI, DirectRig te lo dice.
+- **Duplicar módulos (Pro)**: Ctrl+arrastrar un módulo, o «Duplicar módulo» en su menú, crea una copia con el mismo sonido.
+- **Clic con cuenta de entrada (Pro)**: en el menú del tempo, clic de metrónomo con compás, volumen y salida elegibles, y cuenta de un compás. Se puede asignar a MIDI.
+
+### Cambiado
+- **Tempo en el Modo Escenario**: grande, a la derecha del nombre del preset, y parpadea en cada pulso (el primer tiempo del compás, más fuerte, con el clic activo). En ese modo la barra ya no repite el botón pequeño.
+- **Luz del tempo**: va con el reloj del audio y se enciende cuando suena el pulso, también mientras se cargan plugins. Un preset con tempo propio ya no reinicia el pulso; solo el tap marca dónde cae.
+- **Afinador**: un único modo estándar, cromático (12-TET), para afinar cualquier instrumento y afinación, más los modos compensado y de entonación justa.
+- **Atajos de DirectRig Pro**: sin Mayús, solo lo del directo (Ctrl+1..6 presets de la página, Alt+1..8 snapshots); con Mayús, lo demás (Ctrl+Mayús+1..9 patches recientes, Alt+Mayús+0..9 dispositivo de audio). Un hueco vacío o un snapshot que no existe ya no abre otro patch ni cambia la interfaz de audio.
+- **Ventana de atajos**: cada edición muestra sus propios atajos.
+
+### Corregido
+- **DirectRig Pro en pantallas con otro escalado**: los textos, los desplegables y la gráfica se ajustan al mover la ventana.
+- Textos sin traducir y la etiqueta «FASE 1» en la ventana de MIDI.
+
+### In English
+Expression pedal, metronome click with count-in and a big tempo in Stage Mode.
+- **Expression pedal on modules (Pro)**: right-click a Utility → "Expression pedal: volume...", or a plugin → "Expression pedal: assign...", move the control you want in the plugin (wah, pitch, volume...) and then the pedal. It follows the pedal over its whole travel, is saved in the patch, snapshots do not take it over, moving it does not count as an edit, and a new preset starts where your foot is. If nothing arrives over MIDI, DirectRig tells you.
+- **Duplicate modules (Pro)**: Ctrl+drag a module, or "Duplicate module" in its menu, makes a copy with the same sound.
+- **Click with count-in (Pro)**: in the tempo menu, a metronome click with selectable time signature, volume and output, and a one-bar count-in. It can be assigned to MIDI.
+- **Tempo in Stage Mode**: large, to the right of the preset name, flashing on every beat (the first beat of the bar brighter while the click plays). The bar no longer repeats the small button there.
+- **Tempo light**: it runs on the audio clock and lights up when the beat sounds, also while plugins load. A preset with its own tempo no longer restarts the beat; only a tap sets where it falls.
+- **Tuner**: one standard chromatic mode (12-TET) for any instrument and tuning, plus the compensated and just intonation modes.
+- **DirectRig Pro shortcuts**: without Shift, only the live ones (Ctrl+1..6 presets on the page, Alt+1..8 snapshots); with Shift, the rest (Ctrl+Shift+1..9 recent patches, Alt+Shift+0..9 audio device). An empty slot or a missing snapshot no longer opens another patch or changes the audio interface.
+- **Shortcuts window**: each edition shows its own shortcuts.
+- **DirectRig Pro on displays with different scaling**: text, drop-downs and the graph adjust when the window moves.
+- Untranslated text and the "FASE 1" label in the MIDI window.
+
+---
+
+## [2.0.4] - 2026-12-21
+
+Arreglos de estabilidad en Pro, MIDI Out, Optimizar Windows y el desinstalador. (English below)
+
+### Cambiado
+- **Activación**: el servidor contesta en el idioma de la aplicación.
+- **MIDI Out hacia la pedalera**: es una función de DirectRig Pro y el snapshot que envía es siempre el del banco A.
+- **Una sola ventana**: si abres DirectRig o DirectRig Pro otra vez, sale al frente la ventana que ya estaba abierta.
+
+### Corregido
+- **MIDI Out**: un cambio que llega desde la pedalera ya no se le devuelve. Si se desconecta el USB, el puerto se cierra y se vuelve a abrir solo al reconectarlo.
+- **Cambio de frecuencia desde el panel del driver con Pro abierto**: Pro vuelve a abrir el driver a la frecuencia configurada.
+- **Cambios de snapshot sin corte**: más estables al cambiar rápido de preset, de patch o de banco. Crear o abrir un patch cancela la carga de preset que estuviera pendiente.
+- **Audio**: los valores no válidos que devuelva un plugin VST3 se convierten en silencio, también en la salida WASAPI. Un VST2 que cambia sus entradas o salidas después de cargarse da silencio en vez de fallar.
+- **Control MIDI de plugins VST3** que no tienen entrada de eventos MIDI.
+- **Optimizar Windows, «Revertir todo»**: lo que no se pudo restaurar se conserva en la copia para reintentarlo.
+- **Modo Bunker**: más margen para activarse en equipos lentos.
+- **Licencia**: `license.lic` se guarda de forma segura y un apagón a mitad de escritura no lo deja vacío.
+- **Desinstalador**: no continúa si DirectRig está abierto, está traducido al inglés y avisa si algo no se pudo revertir.
+- **Patcher**: el menú de los bloques de entradas y salidas de la interfaz tenía la etiqueta al revés.
+
+### In English
+Stability fixes in Pro, MIDI Out, Optimize Windows and the uninstaller.
+- **Activation**: the server answers in the app's language.
+- **MIDI Out to the foot controller**: it is a DirectRig Pro feature, and the snapshot it sends is always bank A's.
+- **Single window**: opening DirectRig or DirectRig Pro again brings the open window to the front.
+- **MIDI Out**: a change that comes from the foot controller is no longer echoed back to it. If the USB is unplugged, the port closes and reopens by itself when it comes back.
+- **Sample rate changed from the driver panel with Pro open**: Pro reopens the driver at the configured rate.
+- **Seamless snapshot changes**: steadier when switching presets, patches or banks quickly. Creating or opening a patch cancels a pending preset load.
+- **Audio**: invalid values from a VST3 plugin become silence, also on the WASAPI output. A VST2 that changes its inputs or outputs after loading outputs silence instead of failing.
+- **MIDI control of VST3 plugins** that have no MIDI event input.
+- **Optimize Windows, "Revert all"**: anything that could not be restored stays in the backup so it can be retried.
+- **Bunker Mode**: more time to switch on, for slow computers.
+- **License**: `license.lic` is saved safely; a power cut mid-save no longer leaves it empty.
+- **Uninstaller**: it will not continue while DirectRig is open, it is translated into English, and it warns if something could not be reverted.
+- **Patcher**: the menu label on the interface input and output blocks was swapped.
+
+---
+
+## [2.0.3] - 2026-12-19
+
+Cambio interno en la activación de licencias. Las licencias ya activadas no cambian. (English below)
+
+### Cambiado
+- **Licencia**: la activación y la comprobación usan solo https://directrig.com. Se retira la dirección antigua, que la 2.0.2 aún probaba como segunda opción.
+
+### In English
+Internal change to license activation. Licenses that are already active do not change.
+- **License**: activation and checks use only https://directrig.com. The previous address, which 2.0.2 still tried as a second option, is gone.
+
+---
+
+## [2.0.2] - 2026-12-19
+
+Activación de licencias en la dirección nueva y arreglos en Optimizar Windows. (English below)
+
+### Corregido
+- **Optimizar Windows**: las explicaciones de cada optimización se leen enteras, sin puntos suspensivos, y el nombre del plan de energía sale en el idioma de la aplicación.
+- **Optimizar Windows en inglés**: las pestañas y los títulos con «&» se dibujan bien.
+- **Curva de respuesta**: el aviso «Fuera rango» ya no salta por caídas fuera de la banda de la guitarra.
+
+### Cambiado
+- **Licencia**: la activación y la comprobación usan https://directrig.com en lugar de la dirección antigua. Si esa dirección no responde, se prueba con la antigua. Las licencias ya activadas no cambian.
+
+### In English
+License activation at the new address, and fixes in the Windows optimizer.
+- **Windows optimizer**: the description of each optimization can be read in full, and the power plan name follows the app language.
+- **Windows optimizer in English**: tabs and titles with "&" are drawn correctly.
+- **Response curve**: the out-of-range warning no longer appears for drops outside the guitar band.
+- **License**: activation and checks now use https://directrig.com. If it does not answer, the app tries the previous address. Licenses that are already active do not change.
+
+---
+
+## [2.0.1] - 2026-12-19
+
+Corrige un cierre inesperado. Recomendada para todos, sobre todo si usas DirectRig en directo. (English below)
+
+### Corregido
+- **Curva de respuesta**: abrirla en modo Sombra podía cerrar DirectRig Pro de golpe, sobre todo con simuladores de ampli y presets en memoria. DirectRig usaba el mismo componente y lleva la misma corrección.
+- **Curva de respuesta con cadenas largas**: los plugins de la medición se cargan de uno en uno y esperan tras un cambio de preset, para no frenar la ventana ni la pedalera.
+- **Diagnóstico**: los cierres por memoria dañada ahora quedan en el registro y en el ZIP de diagnóstico. Antes no dejaban rastro.
+- **Licencia**: tras devolver una ampliación a Pro, el aviso ya no dice que la licencia ha subido a Pro.
+
+### Cambiado
+- Los enlaces de la aplicación llevan a la nueva web: https://directrig.com
+
+### In English
+Fixes an unexpected crash. Recommended for everyone, especially if you play live with DirectRig.
+- **Response curve**: opening it in Shadow mode could close DirectRig Pro without warning, especially with amp simulators and presets kept in memory. DirectRig used the same component and gets the same fix.
+- **Response curve with long chains**: the plugins used for measuring load one at a time and wait after a preset change, so the window and the foot controller keep responding.
+- **Diagnostics**: crashes caused by damaged memory are now logged and included in the diagnostics ZIP. They used to leave no trace.
+- **License**: after refunding an upgrade to Pro, the notice no longer says the license was upgraded.
+- Links in the app now open the new website: https://directrig.com
+
+---
+
+## [2.0.0] - 2026-12-18
+
+DirectRig 2 convierte DirectRig Pro en un rig de directo: setlists, snapshots y pedalera MIDI, con cambios de sonido sin cortes. También estrena interfaz y un optimizador de Windows en el que tú eliges cada ajuste. La actualización es gratuita para todas las licencias. (English below)
+
+### Antes de actualizar
+- Tu licencia, perfiles (`.drig`), patches (`.drigpatch`) y ajustes se conservan.
+- Los menús se han reorganizado: «Optimizar Windows y USB» y «Modo Bunker» están ahora en **Herramientas**; la interfaz y el buffer, en **Audio**.
+- En la Trial, la compensación de latencia (PDC) del patcher pasa a necesitar licencia Pro.
+
+### Directo (DirectRig Pro)
+- **Setlists**: cada setlist tiene su propia rejilla de presets (`1A 1B 1C…`), con páginas de 3 a 6 huecos. Los presets se mueven arrastrando, también entre páginas.
+- **Snapshots** dentro de cada preset: guardan parámetros, bypass, mute y volúmenes, y cambian sin recargar los plugins. Transición opcional de parámetros de 15, 30 o 60 ms.
+- **Snapshots con plugins que no avisan de sus cambios**, como algunos simuladores de ampli: DirectRig detecta la edición y guarda su estado completo. El cambio se hace con una segunda copia del plugin, sin corte.
+- **Presets en memoria**: los de la página activa se cargan en segundo plano y cambian al instante. Tú eliges cuántos se mantienen cargados y ves la RAM que ocupan.
+- **Carga por prioridad**: primero lo que suena; los plugins que están siempre en bypass se cargan después. Cada preset muestra su tiempo de carga y su memoria, medidos en tu equipo.
+- **Límite de memoria**: la carga anticipada se detiene antes de dejar a Windows sin RAM.
+- **Spillover**: las colas de reverb y delay siguen sonando al cambiar de preset, de 0 a 10 s, y se acortan solas si falta CPU.
+- **Modo escenario** (F10): setlist, snapshots, tempo y afinador en grande.
+- **Tap Tempo**, con tempo opcional por preset.
+- Flechas del teclado: ← → cambian de snapshot y ↑ ↓ de preset.
+
+### MIDI
+- **Control desde pedalera** (DirectRig y Pro) con MIDI Learn, Program Change y Control Change.
+- **MIDI Out** (Pro): DirectRig envía el preset y el snapshot activos a tu pedalera.
+- Corregida la pérdida de mensajes de algunas pedaleras USB-MIDI en Windows 11 (ajuste opcional y reversible del optimizador).
+
+### Bancos A/B/C (DirectRig Pro)
+- Cambio más rápido y limpio, sin ecos del sonido anterior.
+- Cargar o copiar en un banco ya no detiene el audio.
+- El setlist suena siempre en el banco A; B y C conservan lo suyo para comparar.
+
+### Interfaz
+- Menús por tarea, cabecera de una sola fila y menús emergentes con el tema de la aplicación.
+- Frecuencia de muestreo y buffer desde el menú Audio, solo con los valores que admite tu interfaz.
+- **Buscador de comandos** (Ctrl+K): menús, presets, snapshots y plugins.
+- Patcher: controles sobre el lienzo, volumen de cable de 0 a 200 % y colocación ordenada de los plugins nuevos.
+- Mejor uso con teclado y lector de pantalla, y textos que faltaban por traducir.
+
+### Optimizar Windows
+- Un interruptor por optimización: aplica o revierte solo lo que quieras, con una única petición de administrador.
+- Núcleos reservados para audio (0, 1 o 2) con recomendación según tu procesador.
+- Integridad de memoria de Windows, opcional.
+- Copia de seguridad antes de cada cambio y reversión por grupos o completa.
+
+### Estabilidad
+- El audio ya no puede reservar memoria cuando un plugin cambia muchos parámetros a la vez.
+- Los avisos de reinicio de los plugins solo silencian la salida si cambian sus entradas, salidas o latencia.
+- Presets, ajustes y perfiles se guardan de forma segura aunque se corte la corriente.
+- El registro de cortes distingue la CPU de los plugins del tiempo que se lleva Windows.
+- El patcher usa menos CPU en reposo.
+- Las exclusiones de Windows Defender usan la ruta completa del programa.
+
+### Soporte
+- El ZIP de diagnóstico incluye `PROMPT-IA.md`, un texto para que tu propia IA te ayude a resolver cortes y dudas. Está también en https://directrig.com/support
+
+### In English
+DirectRig 2 turns DirectRig Pro into a live rig. The update is free for every license. Your license, profiles, patches and settings are kept.
+- **Before you update**: menus are now grouped by task. "Optimize Windows & USB" and Bunker Mode are under **Tools**; audio device and buffer are under **Audio**. In the Trial, patcher latency compensation (PDC) now needs a Pro license.
+- **Live (Pro)**: setlists, each with its own preset grid; snapshots; presets kept in memory for instant switching; plugins that sound load first; reverb and delay tails across presets (spillover, 0 to 10 s); Stage Mode (F10); Tap Tempo; arrow keys.
+- **Snapshots with plugins that do not report their edits**, such as some amp simulators: DirectRig detects the edit, stores their full state and switches without a gap.
+- **MIDI**: foot controller support with MIDI Learn, PC and CC (DirectRig and Pro), and MIDI Out (Pro). Fixed lost messages from some USB-MIDI foot controllers on Windows 11.
+- **A/B/C banks (Pro)**: faster, cleaner switching, with no echoes of the previous sound. Loading or copying into a bank no longer stops the audio.
+- **Interface**: one-row header, themed menus, sample rate and buffer in the Audio menu, command search (Ctrl+K), cable volume up to 200 %, better keyboard and screen reader support.
+- **Optimize Windows**: one switch per optimization, reserved audio cores with a recommendation, optional memory integrity setting, and a backup before every change.
+- **Stability**: no memory allocation in the audio thread on large parameter changes, no needless muting when a plugin restarts, safe saving of presets and settings, and lower idle CPU use.
+- **Support**: the diagnostics ZIP includes `PROMPT-IA.md`, a text for your own AI to help you solve dropouts. Also at https://directrig.com/support
+
+---
+
+## [1.0.1 – 1.0.6] - 2026-12-14 / 2026-12-15
+
+- DirectRig en español e inglés, según el idioma de Windows o el que elijas en el menú Ayuda.
+- «Buscar actualizaciones» descarga e instala la versión nueva, y comprueba su firma antes de instalarla.
+- Activación de la licencia por internet; después, el programa funciona sin conexión.
+- «Exportar diagnóstico» crea un ZIP para pedir ayuda. Tú decides si incluye los volcados de memoria.
+- Un plugin que falla al escanearse se aparta solo, y puedes reintentarlo.
+- El desinstalador puede revertir las optimizaciones de Windows.
+- Ventanas y avisos con el tema oscuro y mejor manejo con el teclado.
+
+### In English
+- DirectRig in Spanish and English, following Windows or your choice in the Help menu.
+- "Check for updates" downloads and installs the new version, and checks its signature first.
+- License activation over the internet; after that, the program works offline.
+- "Export diagnostics" creates a ZIP for when you need help. You choose whether it includes memory dumps.
+- A plugin that fails while being scanned is set aside, and you can try it again.
+- The uninstaller can revert the Windows optimizations.
+- Dark windows and messages, and better keyboard use.
+
+---
+
+## [1.0.0] - 2026-12-14
+
+Primera versión: DirectRig y DirectRig Pro para Windows de 64 bits.
+
+- Plugins VST3 y VST2 de 64 bits con audio ASIO y WASAPI.
+- Patcher con varias entradas y salidas, compensación de latencia (PDC) y bancos A/B/C (Pro).
+- Afinador cromático, analizador espectral y curva de respuesta.
+- Optimizador de Windows con copia de seguridad y reversión, y Modo Bunker.
+
+### In English
+First version: DirectRig and DirectRig Pro for 64-bit Windows.
+- 64-bit VST3 and VST2 plugins with ASIO and WASAPI audio.
+- Patcher with several inputs and outputs, latency compensation (PDC) and A/B/C banks (Pro).
+- Chromatic tuner, spectrum analyzer and response curve.
+- Windows optimizer with backup and revert, and Bunker Mode.
