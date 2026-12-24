@@ -10,7 +10,7 @@ Canal oficial de distribución para Windows 10/11 (x64). El código fuente perma
 
 El instalador unificado (`DirectRig-Setup-<version>-win64.exe`) incluye ambas aplicaciones:
 - **DirectRig** — Host VST2/VST3 y ASIO/WASAPI de ultra baja latencia para directo, con afinador cromático, analizador espectral, curva de respuesta, auditoría de Windows/USB y Modo Bunker.
-- **DirectRig Pro** — Todo lo incluido en DirectRig más Patcher multi-canal VST2/VST3 paralelo/serie con PDC y sidechain, setlists, snapshots y tres bancos **A/B/C** en cada preset, para tocar en directo con la pedalera.
+- **DirectRig Pro** — Todo lo incluido en DirectRig más Patcher multi-canal VST2/VST3 paralelo/serie con PDC y sidechain, capturas de amplis (`.nam`) y cabinas (`.wav`), setlists, snapshots y tres bancos **A/B/C** en cada preset, para tocar en directo con la pedalera.
 
 ## Licencias y Modo Trial
 
@@ -21,5 +21,5 @@ Al instalarlo sin licencia funciona en **modo Trial funcional sin caducidad** (a
 
 ## Verificación SHA-256 y Windows SmartScreen
 
-- Cada lanzamiento incluye `SHA256SUMS.txt` y verificación automática SHA-256 integrada dentro del actualizador de ambas aplicaciones (**Ayuda → Buscar actualizaciones...**).
+- Cada lanzamiento incluye `SHA256SUMS.txt` y verificación automática SHA-256 integrada dentro del actualizador de ambas aplicaciones (**Ayuda → Buscar actualizaciones**).
 - **Aviso de Windows Defender SmartScreen:** el instalador aún no lleva firma Authenticode, así que Windows puede mostrar el aviso *«Windows protegió su PC»*. Verifica el hash SHA-256 con `Get-FileHash <archivo>.exe -Algorithm SHA256` contra `SHA256SUMS.txt` y pulsa **Más información → Ejecutar de todas formas**.

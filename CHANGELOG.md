@@ -8,6 +8,69 @@ Only the [latest version](https://github.com/alex19dts/directrig-releases/releas
 
 ---
 
+## [3.1.0] - 2026-12-24
+
+Capturas de amplis y cabinas dentro de DirectRig Pro, tempo por preset y muchas más funciones para la pedalera. Actualización gratuita: tu licencia sirve igual. (English below)
+
+### Añadido
+- **Módulo Captura (Pro)**: abre capturas de amplis y pedales en archivos `.nam`. Arrástralas al patcher o a un cable, pasa a la siguiente de la carpeta con las flechas del módulo y usa una distinta en cada snapshot, sin corte al cambiar. Con mando de entrada y de salida, mismo volumen entre capturas y versión ligera cuando el archivo la trae. No añade latencia a 48 kHz; a 96 y 192 kHz añade 0,36 ms, porque convierte la señal a la frecuencia de la captura.
+- **Módulo Cabina (Pro)**: abre respuestas de altavoces en archivos `.wav`, con low cut y high cut, sin añadir latencia. Pon varias en paralelo para mezclarlas.
+- Al exportar un preset, DirectRig avisa de las capturas y cabinas que usa: no van dentro del archivo.
+- **Cada preset con su tempo y su compás (Pro)**: cambiarlos cuenta como un cambio del preset y se guardan con él. Los presets que no tienen propios usan los generales. Si prefieres los mismos para todos, elígelo con el botón derecho en el tempo.
+- **Más funciones para la pedalera (Pro)**: preset anterior y siguiente, presets A a F de la página, snapshots 1 a 8, banco anterior y siguiente, setlist anterior y siguiente, y setlists 1 a 4. La ventana Control MIDI las reparte en cinco pestañas.
+- **Volver al preset de antes (Pro)**: un solo pedal alterna entre los dos últimos presets.
+- **Snapshot mientras pisas (Pro)**: con la opción «Mientras pisas», el snapshot suena mientras mantienes el pedal y al soltarlo vuelve el anterior.
+- **Volver a lo guardado (Pro)**: en Archivo y con el botón derecho en el preset, deshace todo lo que hayas cambiado desde la última vez que lo guardaste.
+
+### Cambiado
+- **Snapshots (Pro)**: al cambiar de snapshot se conservan los cambios de cada uno. Ajusta todos los que quieras y guarda el preset al final. Añadir, renombrar o borrar un snapshot tampoco toca el archivo hasta que guardas. Con el botón derecho en un snapshot puedes volver a que se descarten los cambios al salir de él.
+- **Bancos A/B/C (Pro)**: al cambiar de banco sigues en el mismo número de snapshot, y un aviso te lo dice si ese banco no lo tiene.
+- **Al volver a abrir DirectRig (Pro)** sigues en el mismo preset, con tus cambios pendientes de guardar.
+- **DirectRig**: el plugin se elige en la misma ventana que en Pro, con buscador y «Solo favoritos», y Ctrl+K está también en el menú Herramientas.
+- La pantalla de carga aparece al abrir un preset desde un archivo, y ya no tapa la ventana en las cargas cortas que DirectRig hace por su cuenta.
+- **Tap tempo (Pro)**: funciona por pares, con el pedal y con el ratón. La primera pulsación no cambia nada y la segunda fija el tempo.
+- **Control MIDI**: lo que asignas funciona al momento, sin cerrar la ventana, y la franja de abajo dice qué hace cada mensaje. Cada pedal tiene una sola función: si lo asignas a otra, se mueve y te avisa. «Grupo» se llama ahora «Página» y «Canción», «Preset».
+- Al conectar un sidechain a un plugin, un aviso recuerda activar su entrada externa.
+- Al guardar en el setlist un preset abierto desde un archivo, DirectRig propone el nombre del archivo.
+- Menús y botones más limpios, sin puntos suspensivos.
+- **Diagnóstico**: prompt de soporte v8.
+
+### Corregido
+- **Sin guardar (Pro)**: al guardar un preset, la copia de sus cambios desaparece de la lista.
+- **Entrada MIDI**: si la pedalera ya estaba elegida en Control MIDI, no se podía elegir también como entrada principal y se quedaba en «Sin MIDI».
+- **Entrada MIDI (Pro)**: al desconectar y volver a conectar la pedalera, o al conectarla con el programa abierto, vuelve a funcionar sola.
+- **Control MIDI**: con un dispositivo solo para el control, «También plugins» no llegaba a los plugins.
+- **Aprender**: ya no toma por error el mensaje que envía el pedal anterior al soltarlo.
+
+### In English
+Amp and cab captures inside DirectRig Pro, a tempo for each preset and many more pedalboard actions. Free update: your license works just the same.
+- **Capture module (Pro)**: opens amp and pedal captures in `.nam` files. Drag them onto the patcher or onto a cable, go to the next one in the folder with the arrows of the module, and use a different one in each snapshot, with no gap when you switch. With input and output controls, the same volume between captures, and a light version when the file carries one. It adds no latency at 48 kHz; at 96 and 192 kHz it adds 0.36 ms, because it converts the signal to the rate of the capture.
+- **Cab module (Pro)**: opens speaker responses in `.wav` files, with low cut and high cut, and adds no latency. Run several in parallel to blend them.
+- When you export a preset, DirectRig tells you which captures and cabs it uses: they do not travel inside the file.
+- **Every preset with its own tempo and time signature (Pro)**: changing them counts as a change of the preset, and they are saved with it. Presets with none of their own use the general ones. If you prefer the same for all, choose it with a right click on the tempo.
+- **More pedalboard actions (Pro)**: previous and next preset, presets A to F on the page, snapshots 1 to 8, previous and next bank, previous and next setlist, and setlists 1 to 4. The Host MIDI Control window has them in five tabs.
+- **Back to the last preset (Pro)**: one pedal switches between the last two presets.
+- **Snapshot while held (Pro)**: with "While held", the snapshot plays while you hold the pedal and the one before comes back on release.
+- **Revert to saved (Pro)**: in File and with a right click on the preset, it undoes everything you changed since you last saved it.
+- **Snapshots (Pro)**: switching snapshots keeps the changes of each one. Adjust as many as you like and save the preset at the end. Adding, renaming or deleting a snapshot does not touch the file until you save either. A right click on a snapshot lets you go back to discarding the changes when you leave it.
+- **Banks A/B/C (Pro)**: switching banks keeps the same snapshot number, and a notice tells you if that bank does not have it.
+- **When you open DirectRig again (Pro)** you are still on the same preset, with your changes waiting to be saved.
+- **DirectRig**: the plugin is chosen in the same window as in Pro, with search and "Favorites only", and Ctrl+K is in the Tools menu too.
+- The loading screen shows when you open a preset from a file, and no longer covers the window during the short loads DirectRig does on its own.
+- **Tap tempo (Pro)**: it works in pairs, with the pedal and with the mouse. The first press changes nothing and the second sets the tempo.
+- **Host MIDI Control**: what you assign works at once, without closing the window, and the strip at the bottom says what each message does. Each pedal has one action: if you assign it to another one, it moves and you are told. "Group" is now "Page" and "Song" is now "Preset".
+- When you connect a sidechain to a plugin, a notice reminds you to turn on its external input.
+- When you save into the setlist a preset opened from a file, DirectRig suggests the name of the file.
+- Cleaner menus and buttons, with no ellipses.
+- **Diagnostics**: support prompt v8.
+- **Fixed (Pro)**: saving a preset removes the copy of its changes from the "Unsaved" list.
+- **Fixed**: a pedalboard already chosen in Host MIDI Control could not be chosen as the main input too; it went back to "No MIDI".
+- **Fixed (Pro)**: a pedalboard unplugged and plugged in again, or connected with the program open, works again by itself.
+- **Fixed**: with a device only for control, "Plugins too" did not reach the plugins.
+- **Fixed**: Learn no longer picks up by mistake the message the previous pedal sends when released.
+
+---
+
 ## [3.0.1] - 2026-12-24
 
 Manual completo y una ventana de Control MIDI más fácil de entender. Actualización gratuita: tu licencia sirve igual. (English below)
