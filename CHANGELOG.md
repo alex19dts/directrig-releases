@@ -8,6 +8,67 @@ Only the [latest version](https://github.com/alex19dts/directrig-releases/releas
 
 ---
 
+## [3.2.0] - 2026-12-25
+
+Cambios sin clics y con las colas enteras, un Looper mucho más completo, presets igualados de volumen y copia de seguridad. Actualización gratuita: tu licencia sirve igual. (English below)
+
+### Añadido
+- **Las colas ya no se cortan**: al apagar un delay o una reverb, también con un snapshot, sus repeticiones terminan solas. Si en algún plugin prefieres que se corten, desmárcalo con el botón derecho en su módulo.
+- **Looper (Pro)**: cada capa cae a tiempo, porque DirectRig resta el retraso de tu equipo. Deshaz y recupera la última capa, también con el pie. El bucle tiene su propio volumen, con ratón o pedal, y puedes quitarle graves o agudos. Al cerrarlo puede seguir sobregrabando y sumar al principio lo que quede sonando. La pausa para al momento, al final de la vuelta o bajando en 3 segundos, y las capas antiguas pueden ir bajando en cada vuelta.
+- **Igualar volumen de los presets (Pro)**: en Herramientas. Toca 8 segundos y DirectRig propone el volumen de cada preset que esté en memoria para que todos suenen igual de fuerte. Tú eliges cuáles aplicar, y se puede deshacer. Cada preset tiene además su volumen, de −12 a +12 dB, con el botón derecho.
+- **Copia de seguridad**: en Archivo. Guarda en un solo archivo tus presets, setlists, perfiles, pedales asignados y ajustes, y los recupera en este ordenador o en otro.
+- **Exportar un preset con todo dentro (Pro)**: sus capturas y cabinas viajan en el mismo archivo.
+- **Los perfiles de DirectRig guardan también el plugin y su sonido**. Se puede desactivar en Archivo.
+- **El valor de lo que mueves**: al mover un control de un plugin ves su nombre, su valor y el que tenía antes. En Pro puedes asignarlo a un pedal ahí mismo, o llevarlo a todos los snapshots con «A todos». Algunos plugins no comunican sus controles.
+- **Pedales a tu medida (Pro)**: elige el mínimo y el máximo de cada pedal de expresión, o dale la vuelta. Hay pedal nuevo para el balance de Utility, la mezcla de Captura y Cabina y el volumen del bucle.
+- **Mezcla en Captura y Cabina (Pro)**: suma tu sonido directo al de la captura o la cabina, los dos a la vez.
+- **Deshacer y rehacer en el patcher (Pro)**: Ctrl+Z y Ctrl+Y, hasta 20 cambios. Un plugin borrado vuelve con su sonido.
+- **Audio Log**: DirectRig recuerda los dos últimos minutos de lo que suena (la duración se elige en Herramientas). Ctrl+G los guarda en un WAV, sin el clic.
+- **Recursos del PC**: tres luces dicen si van justos los plugins, Windows o la RAM. Al pulsarlas ves qué lo causa.
+- **Protección de salida**: si algo pasa de 0 dB, como un acople, baja el volumen al instante. No añade latencia y se puede apagar en Audio.
+- **Copiar los ajustes de un módulo a todos los snapshots (Pro)**, con el botón derecho.
+
+### Cambiado
+- **Cambios más suaves**: bypass, mute, presets, bancos, volúmenes y pedales pasan de un valor a otro sin saltos, igual con cualquier buffer.
+- **Afinador**: menos de medio cent de error de E2 a E6.
+- La latencia y el tiempo de cálculo de cada módulo se ven también con el PDC apagado (Pro).
+- **Looper**: para poder deshacer, el bucle más largo dura la mitad que antes con la misma memoria. Se cambia en «Memoria del looper».
+- **Atajos iguales en los dos programas**: en DirectRig, Ctrl+P elige el plugin, Ctrl+Mayús+I abre el panel de la interfaz y Alt+Mayús+0 a 9 elige la interfaz de audio.
+- **Diagnóstico**: prompt de soporte v9.
+
+### Corregido
+- **Looper (Pro)**: las capas quedaban retrasadas tanto como la latencia del equipo.
+- **Pedales de volumen (Pro)**: movían el sonido a escalones pequeños.
+- **Utility (Pro)**: invertir la fase o sumar a mono podía hacer un clic.
+
+### In English
+Changes with no clicks and whole tails, a much more complete Looper, presets matched in volume and a backup. Free update: your license works just the same.
+- **Tails are no longer cut**: when you switch off a delay or a reverb, with a snapshot too, its repeats end by themselves. If you would rather cut them on a plugin, untick it with a right click on its module.
+- **Looper (Pro)**: every layer lands in time, because DirectRig subtracts the delay of your equipment. Undo the last layer and bring it back, with your foot too. The loop has its own volume, with the mouse or a pedal, and you can take lows or highs off it. When you close it, it can go on overdubbing and add what still rings to the start. The pause stops at once, at the end of the loop or fading out in 3 seconds, and the older layers can go down on each lap.
+- **Match Preset Volumes (Pro)**: in Tools. Play for 8 seconds and DirectRig suggests the volume of each preset in memory so that they all sound equally loud. You choose which ones to apply, and it can be undone. Each preset also has its own volume, from −12 to +12 dB, with a right click.
+- **Backup**: in File. It saves your presets, setlists, profiles, assigned pedals and settings in a single file, and brings them back on this computer or on another one.
+- **Export a preset with everything inside (Pro)**: its captures and cabs travel in the same file.
+- **DirectRig profiles also keep the plugin and its sound**. It can be turned off in File.
+- **The value of what you move**: when you move a control of a plugin you see its name, its value and the one it had before. In Pro you can assign it to a pedal right there, or take it to every snapshot with "To All". Some plugins do not report their controls.
+- **Pedals your way (Pro)**: choose the minimum and the maximum of each expression pedal, or reverse it. There are new pedals for the pan of Utility, the mix of Capture and Cab, and the volume of the loop.
+- **Mix in Capture and Cab (Pro)**: adds your direct sound to that of the capture or the cab, both at the same time.
+- **Undo and redo in the patcher (Pro)**: Ctrl+Z and Ctrl+Y, up to 20 changes. A deleted plugin comes back with its sound.
+- **Audio Log**: DirectRig remembers the last two minutes of the output (choose how long in Tools). Ctrl+G saves them to a WAV, without the click.
+- **PC Resources**: three lights tell you whether the plugins, Windows or the RAM are running short. Press them to see the cause.
+- **Output Protection**: if something goes over 0 dB, such as feedback, it turns the volume down at once. It adds no latency and can be turned off in Audio.
+- **Copy the settings of a module to every snapshot (Pro)**, with a right click.
+- **Smoother changes**: bypass, mute, presets, banks, volumes and pedals go from one value to another with no jumps, the same with any buffer.
+- **Tuner**: less than half a cent of error from E2 to E6.
+- The latency and processing time of each module show with the PDC off too (Pro).
+- **Looper**: to be able to undo, the longest loop lasts half as long as before with the same memory. Change it in "Looper memory".
+- **The same shortcuts in both programs**: in DirectRig, Ctrl+P chooses the plugin, Ctrl+Shift+I opens the panel of the interface and Alt+Shift+0 to 9 chooses the audio interface.
+- **Diagnostics**: support prompt v9.
+- **Fixed (Pro)**: Looper layers were late by as much as the latency of the equipment.
+- **Fixed (Pro)**: volume pedals moved the sound in small steps.
+- **Fixed (Pro)**: inverting the phase or summing to mono in Utility could click.
+
+---
+
 ## [3.1.0] - 2026-12-24
 
 Capturas de amplis y cabinas dentro de DirectRig Pro, tempo por preset y muchas más funciones para la pedalera. Actualización gratuita: tu licencia sirve igual. (English below)
