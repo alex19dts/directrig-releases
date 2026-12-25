@@ -8,6 +8,32 @@ Only the [latest version](https://github.com/alex19dts/directrig-releases/releas
 
 ---
 
+## [3.2.1] - 2026-12-25
+
+La interfaz de audio se recupera sola, y cambiar la frecuencia o el buffer ya no obliga a cargar los presets otra vez. Actualización gratuita: tu licencia sirve igual. (English below)
+
+### Cambiado
+- **Cambiar la frecuencia o el buffer (Pro)**: los presets que están en memoria se quedan en ella y vuelven a estar listos en unos segundos. Antes se cargaban todos de nuevo.
+
+### Corregido
+- **Cable USB suelto (Pro)**: si la interfaz se desconecta, DirectRig Pro avisa, la espera y vuelve a sonar al enchufarla, con la misma frecuencia y el mismo buffer.
+- **Frecuencia elegida en el panel de la interfaz (Pro)**: DirectRig Pro se queda con ella. Con algunas interfaces volvía a la anterior.
+- **Interfaz encendida después de abrir DirectRig**: se conecta sola.
+
+### In English
+
+The audio interface recovers by itself, and changing the sample rate or the buffer no longer means loading the presets again. Free update: your license works as before.
+
+**Changed**
+- **Changing the sample rate or the buffer (Pro)**: the presets in memory stay there and are ready again in a few seconds. Before, all of them were loaded again.
+
+**Fixed**
+- **Loose USB cable (Pro)**: if the interface disconnects, DirectRig Pro tells you, waits for it and plays again when you plug it in, with the same sample rate and buffer.
+- **Sample rate chosen in the interface's own panel (Pro)**: DirectRig Pro keeps it. With some interfaces it went back to the previous one.
+- **Interface turned on after opening DirectRig**: it connects by itself.
+
+---
+
 ## [3.2.0] - 2026-12-25
 
 Cambios sin clics y con las colas enteras, un Looper mucho más completo, presets igualados de volumen y copia de seguridad. Actualización gratuita: tu licencia sirve igual. (English below)
