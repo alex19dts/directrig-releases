@@ -10,7 +10,7 @@ Canal oficial de distribución para Windows 10/11 (x64). El código fuente perma
 
 El instalador unificado (`DirectRig-Setup-<version>-win64.exe`) incluye ambas aplicaciones:
 - **DirectRig** — Host VST2/VST3 y ASIO/WASAPI de ultra baja latencia para directo, con afinador cromático, analizador espectral, curva de respuesta, auditoría de Windows/USB y Modo Bunker.
-- **DirectRig Pro** — Todo lo incluido en DirectRig más Patcher multi-canal VST2/VST3 paralelo/serie con PDC y sidechain, capturas de amplis (`.nam`) y cabinas (`.wav`), setlists, snapshots y tres bancos **A/B/C** en cada preset, para tocar en directo con la pedalera.
+- **DirectRig Pro** — Todo lo incluido en DirectRig más Patcher multi-canal VST2/VST3 paralelo/serie con PDC y sidechain, capturas de amplis (`.nam`) e IR de cabinas (`.wav`), ecualizador, Looper por capas, un Máster para todos los presets, setlists, snapshots y tres bancos **A/B/C** en cada preset, para tocar en directo con la pedalera.
 
 ## Licencias y Modo Trial
 

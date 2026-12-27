@@ -8,6 +8,102 @@ Only the [latest version](https://github.com/alex19dts/directrig-releases/releas
 
 ---
 
+## [3.4.0] - 2026-12-27
+
+Un Máster para todos tus presets, un ecualizador propio y un Looper nuevo, con sus capas una a una. Además, la cola de cada preset a tu gusto, dos IR en un módulo y un medidor mucho más completo. Actualización gratuita: tu licencia sirve igual. (English below)
+
+### Añadido
+- **Máster (Pro)**: un segundo patcher a la derecha, por el que pasan todos tus presets justo antes de salir. Pon ahí una vez el ecualizador de la sala, el compresor o el limitador, y vale para todo el concierto. Pulsa **F9** o **« Máster** para verlo o esconderlo: escondido sigue sonando. No cambia al cambiar de preset, de banco ni de setlist, y tiene sus propios presets, que también puedes cambiar con el pie.
+- **Máster: cada salida, la suya**: si un preset sale por la 3 y otro por la 5-6, cada salida pasa por su propia copia, con los mismos ajustes. La cola del preset anterior termina por donde sonaba, sin mezclarse. Abajo se lee qué salidas lo usan y cuánta latencia añade.
+- **Máster: Pre-fade o Post-fade**: con **Pre-fade** el volumen y el mute de Salidas van después del Máster; con **Post-fade**, antes. Se guarda con cada preset del Máster.
+- **Ecualizador (Pro)**: módulo nuevo, para añadir en el patcher o con clic derecho en un cable. Ocho puntos que arrastras con el ratón, con lo que suena dibujado detrás: corte de graves y de agudos (12 o 24 dB por octava), graves, agudos y cuatro puntos libres. La rueda cambia el Q y el doble clic apaga o enciende un punto. No añade latencia. Se guarda con el preset y con cada snapshot, y tiene sus propios presets: siete para empezar y los que tú guardes.
+- **Panel nuevo del Looper (Pro)**: haz doble clic en el módulo. Una rueda enseña la onda del bucle y por dónde va, y al lado están el botón grande, **Pausa**, **Deshacer capa** y **Borrar**. Debajo, el volumen y los filtros. La cuenta atrás se ve en grande. Todo lo demás está en **Ajustes**. En el patcher queda la rueda: un clic graba, toca o añade una capa.
+- **Las capas del Looper, una a una (Pro)**: el panel tiene la lista de capas, cada una con su onda. Puedes cambiar el volumen de cualquiera, silenciarla o borrarla sin tocar las demás. Cada vez que pisas para añadir se graba una capa nueva desde ese momento. Caben 8. En **Ajustes › Al llegar a 8 capas** eliges qué pasa al grabar otra: **Unir las 2 más antiguas**, que siguen sonando como una sola, o **No grabar más**, y te avisa. Al cerrar el programa se guardan ya mezcladas.
+- **Looper: empezar al tocar (Pro)**: en **Ajustes**, elige **Al tocar** y la grabación empieza con tu primera nota, con el ataque entero. El control **Umbral** separa el ruido de la nota, y enseña lo que entra ahora.
+- **Looper: media velocidad, al revés, una vez y duplicar (Pro)**: el bucle puede sonar a mitad de velocidad en el mismo tono, hacia atrás, o una sola vez al pisar. **Duplicar** lo hace el doble de largo para que añadas capas distintas en cada mitad. Puedes grabar encima de todas las maneras. Con el bucle por compases, el cambio espera al compás. Cada función tiene su acción en la pestaña **Looper** de Control MIDI.
+- **La cola, en cada preset (Pro)**: haz clic derecho en un preset y elige en **Cola al salir del preset** cuántos segundos sigue sonando al cambiar a otro, o ninguno. Los presets que no tienen la suya usan la general, en el menú **Directo**. Sin cola, el ordenador trabaja menos en el cambio. Se guarda con el preset y va con él al duplicarlo o exportarlo.
+- **Fundido progresivo de la cola (Pro)**: marca **Fundido progresivo desde la mitad** en la cola de un preset o en la general. La cola del preset anterior empieza a bajar a la mitad de su tiempo, sin que se note el principio, y al final ya no se oye. Pensado para cadenas con un delay o una reverb que durarían muchos segundos o minutos. Viene desmarcado.
+- **Knee en la puerta de ruido (Pro)**: el control **Knee** redondea la curva alrededor del threshold, y la puerta deja de actuar de golpe. Se ve en el dibujo. **Suave**, **Normal** y **Seca** están ahora con **Hard knee**, como hasta ahora, y con **Soft knee**. Tus presets suenan igual hasta que lo toques.
+- **Medidor con ajustes propios**: el botón **Ajustes** del medidor grande tiene **Escala** (cuánto sitio ocupan en la barra los niveles bajos), **Picos arriba** (de 0,2 a 20 segundos, o siempre) y **RMS AES17**, que suma 3 dB. Cada entrada, cada salida y cada módulo Medidor guarda los suyos, y el medidor pequeño los sigue.
+- **Congelar el medidor**: el botón **Congelar** deja quietos el medidor grande y el pequeño de ese punto para leerlos con calma. Lo que suena mientras tanto no cuenta en la medida. **Reiniciar** borra ahora también los picos del pequeño.
+- **Comparar presets con el medidor**: suena el preset que te gusta de volumen, pulsa **Fijar referencia** y cambia a otro. Debajo de cada cifra ves cuántos dB está por encima o por debajo, y una línea en las barras marca el nivel de la referencia. La medida empieza de nuevo con cada preset.
+- **Pico real y último minuto en el medidor**: en **Ajustes**, **Pico real (True Peak, dBTP)** cuenta también los picos que quedan entre dos muestras, que son los que saturan al convertir o al pasar a MP3. **Ver el último minuto** enseña cómo ha ido el nivel.
+- **Dos IR en un mismo módulo (Pro)**: en el panel del IR, **Añadir un segundo IR** y el control **IR 1 / IR 2** los mezcla, como dos micrófonos delante de la caja. El programa los pone a tiempo para que no se resten graves entre ellos, y con **Mismo volumen** la mezcla suena igual de fuerte en cualquier punto. Usa el doble de CPU que uno solo.
+- **Fase y longitud del IR (Pro)**: **Invertir fase**, también solo para el segundo, y **Longitud**, que recorta el final de la respuesta: con menos milisegundos se oye menos sala.
+- **Graves, medios y agudos en la Captura (Pro)**: tres controles en su panel, de −12 a +12 dB, después del ampli. A cero no cambian nada. Se guardan con cada snapshot.
+
+### Cambiado
+- **El módulo Cabina se llama ahora IR (Pro)**, que es como lo llama todo el mundo. Funciona igual, y los que ya tienes en tus presets conservan su nombre.
+
+### Corregido
+- **Volver a un preset mientras su cola se apagaba (Pro)**: lo que quedaba de la cola volvía de golpe a todo volumen y podía sonar un clic.
+- **Filtros del bucle en el Looper (Pro)**: al volver a encender un filtro se colaba un resto muy flojo del sonido de antes.
+- **El bucle al cambiar de preset o de banco (Pro)**: seguía a tiempo, pero podía sonar un clic en el cambio. Ahora pasa de uno a otro sin corte.
+- **Pantalla de carga al cambiar de banco y de preset (Pro)**: podía salir un momento aunque todo estuviera ya en memoria.
+- **Presets con su propio volumen (Pro)**: al entrar sonaban un instante a su volumen de fábrica y luego bajaban o subían al suyo.
+- **Volver a un preset con su cola sonando (Pro)**: a veces faltaba un trozo muy corto de la cola.
+- **Notas MIDI al cambiar de banco (Pro)**: una nota tocada justo en el cambio podía no llegar al banco nuevo.
+- **Looper (Pro)**: una grabación que llenaba toda la memoria podía cerrar el programa. Pisar un poco antes del primer tiempo ya no espera un compás de más, una capa grabada justo después de deshacer otra se oye, cancelar la cuenta la para también en el clic, la cuenta atrás ya no empieza en 5, y el primer tiempo se graba entero también con plugins de latencia detrás del Looper.
+- **Botón del Looper en un preset sin su módulo (Pro)**: ya no empieza una grabación ni una capa en silencio. Avisa, y el bucle que tengas no cambia. El aviso se ve también al pisar un pedal: antes lo tapaba el mensaje del MIDI.
+- **Clic (Pro)**: al cambiar el tempo, el compás o la frecuencia podía quedarse callado unos segundos. Ahora sigue en su sitio.
+- **Punto de conexión (Pro)**: poner un delay, o cambiar de tipo mientras tocas, ya no hace clic.
+- **Puerta de ruido (Pro)**: pasar de «Seca» a «Normal» o «Suave» ya no la abre un momento.
+- **Captura e IR (Pro)**: si falta su archivo, el sonido pasa sin cambios, también con los mandos movidos. Un `.wav` dañado ya no puede cerrar el programa.
+- **Igualar volumen de los presets (Pro)**: medía mal los presets con salida en mono.
+- **Salida en un solo canal**: los medidores, el Audio Log y la curva de respuesta usan el canal que suena, no el 1. En mono, el pico es el que sale de verdad.
+- **Afinador (Pro)**: con la entrada en mono ya no escucha también la segunda entrada.
+- **Snapshots (Pro)**: al silenciar un cable añadido después de crearlos, cambiaba en todos. El botón Bypass usa ya los volúmenes del snapshot activo.
+- **Curva de respuesta y latencia (Pro)**: la latencia de arriba cuenta los plugins también con el PDC apagado, el volumen del bucle ya no altera la curva, y algunos filtros ya no salen con la fase al revés.
+
+### In English
+
+A Master for all your presets, an equalizer of our own and a new Looper, with its layers one by one. Also, the tail of each preset your way, two IRs in one module and a far more complete meter. Free update: your license works just the same.
+
+**Added**
+- **Master (Pro)**: a second patcher at the right, that all your presets go through just before leaving. Put the equalizer for the room, the compressor or the limiter there once, and it serves for the whole show. Press **F9** or **« Master** to see it or hide it: hidden, it keeps sounding. It does not change with the preset, the bank or the setlist, and it has its own presets, which you can also change with your foot.
+- **Master: one for each output**: if a preset leaves through output 3 and another one through 5-6, each output goes through its own copy, with the same settings. The tail of the previous preset ends where it was sounding, without mixing. At the bottom you read which outputs use it and how much latency it adds.
+- **Master: Pre-fade or Post-fade**: with **Pre-fade** the volume and mute of Outputs come after the Master; with **Post-fade**, before it. It is saved with each Master preset.
+- **Equalizer (Pro)**: a new module, to add in the patcher or by right-clicking a cable. Eight points that you drag with the mouse, with the sound drawn behind: low and high cut (12 or 24 dB per octave), low, high and four free points. The wheel changes the Q and a double click turns a point off or on. It adds no latency. It is saved with the preset and with each snapshot, and it has its own presets: seven to start with and the ones you save.
+- **New Looper panel (Pro)**: double-click the module. A wheel shows the wave of the loop and where it is, with the big button, **Pause**, **Undo layer** and **Clear** beside it. Below are the volume and the filters. The count-in is shown in large. Everything else is under **Settings**. The patcher keeps the wheel: a click records, plays or adds a layer.
+- **The layers of the Looper, one by one (Pro)**: the panel lists the layers, each with its wave. You can change the volume of any of them, silence it or delete it without touching the rest. Every time you press to add, a new layer is recorded from that moment. There is room for 8. In **Settings › When there are 8 layers** you choose what happens when you record another: **Join the 2 oldest**, which keep playing as a single one, or **Record no more**, and it tells you. When you close the program they are saved already mixed.
+- **Looper: start when you play (Pro)**: under **Settings**, choose **When you play** and recording starts with your first note, with its whole attack. The **Threshold** control separates the noise from the note, and shows what is coming in now.
+- **Looper: half speed, reverse, once and duplicate (Pro)**: the loop can play at half speed in the same pitch, backwards, or just once each time you press. **Duplicate** makes it twice as long, so you can add different layers in each half. You can record on top in all of them. With the loop in bars, the change waits for the bar. Each one has its own action in the **Looper** tab of MIDI Control.
+- **A tail for each preset (Pro)**: right-click a preset and choose in **Tail when leaving the preset** how many seconds it goes on sounding when you switch to another one, or none. Presets with none of their own use the general tail, in the **Live** menu. With no tail, the computer works less during the switch. It is saved with the preset and goes with it when you duplicate or export it.
+- **Gradual tail fade (Pro)**: tick **Gradual fade from halfway** in the tail of a preset or in the general one. The tail of the previous preset starts to go down halfway through its time, with no noticeable start, and by the end it is no longer heard. Made for chains with a delay or a reverb that would last for many seconds or minutes. Off by default.
+- **Knee in the noise gate (Pro)**: the **Knee** control rounds the curve around the threshold, so the gate no longer acts all at once. You can see it in the drawing. **Soft**, **Normal** and **Tight** now come with **Hard knee**, as before, and with **Soft knee**. Your presets sound the same until you change it.
+- **A meter with its own settings**: the **Settings** button of the big meter has **Scale** (how much of the bar the low levels take), **Peak hold** (from 0.2 to 20 seconds, or forever) and **AES17 RMS**, which adds 3 dB. Each input, each output and each Meter module keeps its own, and the small meter follows them.
+- **Freeze the meter**: the **Freeze** button holds the big meter and the small one of that point still, so you can read them calmly. What plays meanwhile does not count in the measurement. **Reset** now also clears the peaks of the small one.
+- **Compare presets with the meter**: play the preset whose volume you like, press **Set reference** and switch to another one. Under each figure you see how many dB it is above or below, and a line on the bars marks the level of the reference. The measurement starts again with each preset.
+- **True peak and the last minute in the meter**: under **Settings**, **True Peak (dBTP)** also counts the peaks between two samples, the ones that clip when converting or when making an MP3. **Show the last minute** shows how the level has been.
+- **Two IRs in one module (Pro)**: in the IR panel, **Add a second IR**, and the **IR 1 / IR 2** control mixes them, like two microphones in front of the cab. The program puts them on time so they do not cancel each other's lows, and with **Same volume** the mix is as loud at any point. It uses twice the CPU of a single one.
+- **Phase and length of the IR (Pro)**: **Invert phase**, also for the second one alone, and **Length**, which cuts the end of the response: with fewer milliseconds you hear less room.
+- **Bass, mids and treble in the Capture (Pro)**: three controls in its panel, from −12 to +12 dB, after the amp. At zero they change nothing. They are saved with each snapshot.
+
+**Changed**
+- **The Cab module is now called IR (Pro)**, the name everybody uses. It works the same, and the ones already in your presets keep their name.
+
+**Fixed**
+- **Going back to a preset while its tail was fading (Pro)**: what was left of the tail came back at full volume at once and could click.
+- **Loop filters in the Looper (Pro)**: turning a filter on again let through a very faint leftover of the previous sound.
+- **The loop when switching presets or banks (Pro)**: it kept time, but the switch could click. Now it goes from one to the other with no gap.
+- **Loading screen when switching bank and preset (Pro)**: it could show for a moment although everything was already in memory.
+- **Presets with their own volume (Pro)**: for an instant they came in at their original volume and then moved to their own.
+- **Going back to a preset while its tail is sounding (Pro)**: a very short piece of the tail was sometimes missing.
+- **MIDI notes when switching banks (Pro)**: a note played right at the switch might not reach the new bank.
+- **Looper (Pro)**: a recording that filled all the memory could close the program. Pressing slightly before the first beat no longer waits an extra bar, a layer recorded right after undoing another one is heard, cancelling the count-in also stops it in the click, the countdown no longer starts at 5, and the first beat is recorded whole even with plugins that add latency after the Looper.
+- **Looper button in a preset without its module (Pro)**: it no longer starts a silent recording or layer. It tells you, and the loop you have does not change. The message also shows when you press a pedal: the MIDI message used to cover it.
+- **Click (Pro)**: when the tempo, the time signature or the sample rate changed, it could go silent for a few seconds. Now it stays in place.
+- **Connection point (Pro)**: setting a delay, or changing its type while you play, no longer clicks.
+- **Noise gate (Pro)**: going from Tight to Normal or Soft no longer opens it for a moment.
+- **Capture and IR (Pro)**: if its file is missing, the sound goes through unchanged, even with the knobs moved. A damaged `.wav` can no longer close the program.
+- **Match Preset Volumes (Pro)**: presets with a mono output were measured wrong.
+- **Output on a single channel**: the meters, the Audio Log and the response curve use the channel that sounds, not channel 1. In mono, the peak is the one that really goes out.
+- **Tuner (Pro)**: with a mono input it no longer listens to the second input as well.
+- **Snapshots (Pro)**: muting a cable added after they were created changed it in all of them. The Bypass button now uses the volumes of the active snapshot.
+- **Response curve and latency (Pro)**: the latency at the top counts the plugins with the PDC off too, the volume of the loop no longer changes the curve, and some filters are no longer shown with their phase inverted.
+
+---
+
 ## [3.2.1] - 2026-12-25
 
 La interfaz de audio se recupera sola, y cambiar la frecuencia o el buffer ya no obliga a cargar los presets otra vez. Actualización gratuita: tu licencia sirve igual. (English below)
