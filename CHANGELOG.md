@@ -8,6 +8,88 @@ Only the [latest version](https://github.com/alex19dts/directrig-releases/releas
 
 ---
 
+## [3.5.0] - 2026-12-28
+
+DirectRig también guarda tus sonidos en presets, los mismos que abre DirectRig Pro. Y muchos arreglos para tocar tranquilo: tus cambios vuelven aunque se apague Windows, el audio de Windows se recupera solo y cada preset entra siempre igual. Actualización gratuita: tu licencia sirve igual. (English below)
+
+### Añadido
+- **Presets en DirectRig**: guarda tu plugin con su sonido y su volumen en un preset (**Ctrl+S**) y ábrelo cuando quieras, desde **Archivo**, con **Ctrl+1** a **Ctrl+9** o con el pie (**Preset anterior**, **Preset siguiente** y los cuatro primeros en Control MIDI). El preset tiene su propio botón en la barra, y DirectRig te avisa si vas a dejar uno con cambios sin guardar.
+- **El mismo preset en los dos programas**: un preset de DirectRig se abre en DirectRig Pro tal cual, y DirectRig abre los de Pro que llevan un solo plugin. Con doble clic se abre en el programa que tengas abierto o en el de tu licencia.
+
+### Cambiado
+- **Cada archivo, una cosa**: un preset (`.drig`) es tu sonido y un perfil (`.drigp`) es tu interfaz de audio, igual en DirectRig y en DirectRig Pro. Los perfiles se abren y se guardan desde el menú **Audio**, igual que los presets desde **Archivo**, y ya no llevan ni el plugin ni el volumen: cambiar de interfaz no cambia tu sonido. Los que lo llevaban lo pasan solos, con su volumen, a un preset con el mismo nombre la primera vez que abres el programa, y los pedales que cargaban un perfil abren ahora el preset del mismo puesto.
+- **Los mismos menús en los dos programas**: mismo orden, mismos nombres y mismos atajos. La interfaz se elige solo en su botón de la barra. DirectRig Pro gana en el menú **Audio** Safe Mode (**Ctrl+Shift+M**), reiniciar el motor (**Ctrl+R**), silenciar (**Ctrl+M**) y bypass (**Ctrl+Shift+B**), y en **Presets guardados** salen hasta 40.
+- **Plugins en otra carpeta**: añádela en el gestor de plugins y se escanea sola. En DirectRig desaparece el botón de los tres puntos, que cargaba un plugin sin apuntarlo en la lista: sus presets no se podían volver a abrir.
+
+### Corregido
+- **Muchos presets (Pro)**: con más de 30 presets guardados, elegir un perfil de audio en el menú abría un preset. Con muchos más, les pasaba también a otras órdenes del menú.
+- **Apagar o reiniciar Windows con el programa abierto** ya no pierde lo que no habías guardado: al volver está como lo dejaste, y Windows recupera su plan de energía.
+- **Si el programa se cierra de golpe** (por ejemplo, por un plugin), al abrirlo vuelve con tus cambios: se guarda una copia cada dos minutos mientras haya algo sin guardar. No cambia el archivo de tu preset.
+- **Portátiles y pantallas pequeñas**: las ventanas de Ajustes, Control MIDI y Gestor de plugins caben siempre enteras. En un portátil Full HD al 150 %, los botones del Modo Bunker quedaban fuera de la pantalla.
+- **Audio de Windows (WASAPI)**: tras un tropiezo de la entrada, el retraso que quedaba (30 ms o más) ya no se queda hasta reiniciar el audio: se corrige solo en unos segundos, sin cortes. La latencia que ves lo cuenta.
+- **Audio de Windows (WASAPI)**: si la entrada no se puede abrir, ahora te dice por qué y qué hacer. Antes solo había silencio.
+- **Gestor de plugins**: los favoritos y las carpetas que cambias durante un escaneo se conservan, y al detenerlo lo dice.
+- **Cada preset entra siempre igual (Pro)**: al volver a un preset suena el snapshot con el que lo guardaste. Antes, si seguía en memoria, volvía al último que habías usado, y si no, al guardado. Tus cambios sin guardar siguen en su snapshot.
+- **Si falta un plugin (Pro)**, el sonido pasa por donde estaba, como si estuviera en bypass, en vez de quedarse el preset mudo. El aviso con su nombre sale también al cambiar con el pie.
+- **Tecla mantenida (Pro)**: un atajo que dejas pulsado cuenta una sola vez. Antes, **Ctrl+M** mantenido podía acabar sin silenciar.
+- **Banco siguiente (Pro)** ya no pierde una pisada después de pedir un banco vacío.
+- **Volver tras soltar la interfaz**: **Ctrl+R** abre otra vez la que soltaste con **Ctrl+Shift+D**. Antes no hacía nada.
+- **Siempre visible** funciona a la primera con cualquier plugin, y DirectRig lo recuerda aunque se cierre de golpe.
+- **Optimizar Windows** ya no cambia el modo de interrupción (MSI) de tus tarjetas, solo el núcleo que las atiende. Si una versión anterior lo cambió, vuelve a su valor la próxima vez que pulses **Aplicar cambios** o **Revertir todo**.
+- **Modo Bunker**: si se va la luz con el Bunker encendido, al volver a Windows DirectRig te pide permiso y devuelve la red y los servicios. También reanuda los programas que había puesto en pausa. Si lo apagas mientras aún se está encendiendo, se apaga del todo.
+- **Igualar volumen (Pro)** mide todos los presets sin el Máster y cuenta bien las salidas mono, que antes medía 3 dB de más.
+- **Looper (Pro)**: las capas grabadas a media velocidad ya no se quedan mudas al cambiar la memoria o la frecuencia.
+- **Captura (Pro)**: un archivo `.nam` incompleto da siempre su aviso y nunca se intenta usar.
+- **Audio de Windows (WASAPI)**: si Windows corta la salida, por ejemplo al cambiar el formato en su panel, el sonido vuelve solo en un par de segundos.
+- **Cambiar de preset con el pie mientras hay un cuadro abierto (Pro)**: el preset nuevo suena al momento, y al aceptar el cuadro no se guarda ni se cambia nada en él. DirectRig te lo dice.
+- **Cerrar el programa con un cuadro o un menú abierto** ya no puede acabar en un cierre con error: primero se cancela el cuadro y luego se guarda la sesión.
+- **Máster (Pro)**: las ventanas de sus plugins siguen abiertas al cambiar de preset.
+- **Varias pantallas (Pro)**: la ventana vuelve a la pantalla de la izquierda o de arriba donde la dejaste. Si esa pantalla ya no está, se abre en la principal.
+- **Archivos dañados**: un preset cortado, una copia de seguridad manipulada o un WAV que miente sobre su tamaño dan un aviso claro. En un perfil de audio dañado, los números que no pueden ser se ignoran.
+- **Si un plugin cierra el programa**, el registro dice cuál fue, también cuando el plugin se rinde solo, que antes no dejaba rastro. Ayuda a soporte a encontrar la causa a la primera.
+- **El patcher (Pro)** se dibuja otra vez solo si la tarjeta gráfica se reinicia.
+
+### In English
+
+DirectRig saves your sounds in presets too, the same ones DirectRig Pro opens. And many fixes so you can play with peace of mind: your changes come back even if Windows shuts down, Windows audio recovers by itself and every preset always comes in the same way. Free update: your license works just the same.
+
+**Added**
+- **Presets in DirectRig**: save your plugin with its sound and its volume in a preset (**Ctrl+S**) and open it whenever you want, from **File**, with **Ctrl+1** to **Ctrl+9** or with your foot (**Previous preset**, **Next preset** and the first four in MIDI Control). The preset has its own button on the bar, and DirectRig warns you if you are about to leave one with unsaved changes.
+- **The same preset in both programs**: a preset from DirectRig opens in DirectRig Pro as it is, and DirectRig opens the ones from Pro that have a single plugin. A double click opens it in the program you have open or in the one of your license.
+
+**Changed**
+- **Each file, one thing**: a preset (`.drig`) is your sound and a profile (`.drigp`) is your audio interface, the same in DirectRig and in DirectRig Pro. Profiles are opened and saved from the **Audio** menu, just like presets from **File**, and no longer carry the plugin or the volume: changing interface does not change your sound. The ones that did move it on their own, with its volume, to a preset with the same name the first time you open the program, and the pedals that loaded a profile now open the preset in the same place.
+- **The same menus in both programs**: same order, same names and same shortcuts. The interface is chosen only in its button on the bar. DirectRig Pro gains, in the **Audio** menu, Safe Mode (**Ctrl+Shift+M**), restarting the engine (**Ctrl+R**), mute (**Ctrl+M**) and bypass (**Ctrl+Shift+B**), and **Saved Presets** lists up to 40.
+- **Plugins in another folder**: add it in the plugin manager and it is scanned at once. In DirectRig, the three-dots button is gone: it loaded a plugin without adding it to the list, so its presets could not be opened again.
+
+**Fixed**
+- **Many presets (Pro)**: with more than 30 saved presets, choosing an audio profile in the menu opened a preset. With many more, it also happened to other menu commands.
+- **Turning off or restarting Windows with the program open** no longer loses what you had not saved: when you come back it is as you left it, and Windows gets its power plan back.
+- **If the program closes suddenly** (because of a plugin, for example), it opens again with your changes: a copy is kept every two minutes while something is unsaved. The file of your preset does not change.
+- **Laptops and small screens**: the Settings, MIDI Control and plugin manager windows always fit. On a Full HD laptop at 150 %, the Bunker Mode buttons were off the screen.
+- **Windows audio (WASAPI)**: after a hiccup of the input, the delay that was left (30 ms or more) no longer stays until the audio is restarted: it corrects itself in a few seconds, without gaps. The latency you see counts it.
+- **Windows audio (WASAPI)**: if the input cannot be opened, it now tells you why and what to do. Before, there was only silence.
+- **Plugin manager**: the favourites and folders you change during a scan are kept, and stopping it says so.
+- **Every preset comes in the same way (Pro)**: going back to a preset plays the snapshot you saved it with. Before, if it was still in memory it came back to the last one you had used, and otherwise to the saved one. Your unsaved changes stay in their snapshot.
+- **If a plugin is missing (Pro)**, the sound goes through where it was, as if it were bypassed, instead of leaving the preset silent. The notice with its name also shows when you change with your foot.
+- **A key held down (Pro)**: a shortcut you keep pressed counts only once. Before, holding **Ctrl+M** could end up not muting.
+- **Next bank (Pro)** no longer loses a press after asking for an empty bank.
+- **Coming back after releasing the interface**: **Ctrl+R** opens again the one you released with **Ctrl+Shift+D**. Before, it did nothing.
+- **Always on Top** works the first time with any plugin, and DirectRig remembers it even if it closes suddenly.
+- **Optimize Windows** no longer changes the interrupt mode (MSI) of your cards, only the core that serves them. If an earlier version changed it, it goes back to its value the next time you press **Apply Changes** or **Revert Everything**.
+- **Bunker Mode**: if the power goes out with the Bunker on, when you come back to Windows DirectRig asks for permission and gives back the network and the services. It also resumes the programs it had paused. If you turn it off while it is still turning on, it turns off completely.
+- **Match volume (Pro)** measures every preset without the Master and counts mono outputs properly: before, they measured 3 dB too much.
+- **Looper (Pro)**: layers recorded at half speed no longer go silent when you change the memory or the sample rate.
+- **Capture (Pro)**: an incomplete `.nam` file always tells you, and is never used.
+- **Windows audio (WASAPI)**: if Windows cuts the output, for example when its format is changed in the Windows panel, the sound comes back by itself in a couple of seconds.
+- **Changing the preset with your foot while a dialog is open (Pro)**: the new preset sounds at once, and accepting the dialog does not save or change anything in it. DirectRig tells you.
+- **Closing the program with a dialog or a menu open** can no longer end in a crash: the dialog is cancelled first and then the session is saved.
+- **Master (Pro)**: the windows of its plugins stay open when you change preset.
+- **Several screens (Pro)**: the window goes back to the screen on the left or above where you left it. If that screen is not there any more, it opens on the main one.
+- **Damaged files**: a preset that was cut, a backup that was tampered with or a WAV that lies about its size give a clear message. In a damaged audio profile, the impossible numbers are ignored.
+- **If a plugin closes the program**, the log says which one, also when the plugin gives up by itself, which left no trace before. It helps support find the cause at once.
+- **The patcher (Pro)** is drawn again by itself if the graphics card restarts.
+
 ## [3.4.0] - 2026-12-27
 
 Un Máster para todos tus presets, un ecualizador propio y un Looper nuevo, con sus capas una a una. Además, la cola de cada preset a tu gusto, dos IR en un módulo y un medidor mucho más completo. Actualización gratuita: tu licencia sirve igual. (English below)

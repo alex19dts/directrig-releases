@@ -16,8 +16,8 @@ El instalador unificado (`DirectRig-Setup-<version>-win64.exe`) incluye ambas ap
 
 Al instalarlo sin licencia funciona en **modo Trial funcional sin caducidad** (audio ASIO/WASAPI, plugins y diagnóstico activos con sesión limpia).
 
-- **Licencia DirectRig:** desbloquea todas las funciones de DirectRig (guardar/cargar perfiles `.drigp`, Modo Bunker y aplicar optimizaciones de Windows).
-- **Licencia DirectRig Pro:** desbloquea **DirectRig Pro y DirectRig** completos (guardar presets `.drig`, bancos A/B/C y plugins ilimitados). Los archivos `.drigpatch` y los perfiles `.drig` de versiones anteriores se siguen abriendo. Quien ya tenga DirectRig puede actualizar a Pro con descuento (*upgrade*).
+- **Licencia DirectRig:** desbloquea todas las funciones de DirectRig (guardar y abrir presets `.drig` y perfiles de audio `.drigp`, Modo Bunker y aplicar optimizaciones de Windows).
+- **Licencia DirectRig Pro:** desbloquea **DirectRig Pro y DirectRig** completos (setlists, bancos A/B/C y plugins ilimitados). Un preset de DirectRig se abre tal cual en Pro. Los archivos `.drigpatch` y los perfiles `.drig` de versiones anteriores se siguen abriendo. Quien ya tenga DirectRig puede actualizar a Pro con descuento (*upgrade*).
 
 ## Verificación SHA-256 y Windows SmartScreen
 
